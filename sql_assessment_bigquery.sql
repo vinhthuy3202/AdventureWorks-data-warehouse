@@ -10,7 +10,7 @@
 
 
 -- -----------------------------------------------------------------------------
--- Question 1 (2 points)
+-- Question 1 
 -- From FactInternetSales, calculate total sales and number of orders by year
 -- and month. Return: OrderYear, OrderMonth (yyyy/mm), SalesMonthAmount,
 -- Number_orders, SalesMonthAmount_cumulative (running total within each year).
@@ -29,7 +29,7 @@ from revenue;
 
 
 -- -----------------------------------------------------------------------------
--- Question 2 (3 points)
+-- Question 2 
 -- From FactInternetSales, FactResellerSales, DimProduct and DimProductCategory,
 -- return orders that:
 --   * were placed from 2019-06-01 to 2021-06-30
@@ -77,7 +77,7 @@ order by SalesAmount desc;   -- added: the question asks for descending SalesAmo
 
 
 -- -----------------------------------------------------------------------------
--- Question 3 (2 points)
+-- Question 3 
 -- Management wants to see each product's contribution to revenue by region.
 -- From DimProduct, FactInternetSales and DimSalesTerritory, return
 -- PercentofTotalInCountry: the share of each product's sales within its
@@ -108,7 +108,7 @@ from percent_territory;
 
 
 -- -----------------------------------------------------------------------------
--- Question 4 (2 points)
+-- Question 4 
 -- Compare sales on odd and even weekdays. Odd weekdays are Tue/Thu/Sat
 -- (day of week 3, 5, 7) and even weekdays are Mon/Wed/Fri (2, 4, 6).
 -- Sundays are excluded (company day off). The holiday period from 26 Dec to
@@ -139,7 +139,7 @@ order by OrderDate;   -- added: the question asks for ascending date order
 
 
 -- -----------------------------------------------------------------------------
--- Question 5 (1 point, Middle-Senior level)
+-- Question 5 
 -- Tables: Employee (id, name, salary, department_id) and Department (id, name).
 -- For each department, find the employees whose salary is within the top 3
 -- distinct salaries. If a department has fewer than 3 distinct salaries,
